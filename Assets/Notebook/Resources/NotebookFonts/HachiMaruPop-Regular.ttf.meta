@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 75e6aea3e29e4e89b0b0d52ee25ae3c3
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 1
+  characterPadding: 0
+  includeFontData: 1
+  fontNames: []
+  fallbackFontReferences: []
+  customCharacters:
+  fontRenderingMode: 0
